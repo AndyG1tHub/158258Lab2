@@ -1,0 +1,143 @@
+﻿/*
+   New Perspectives on HTML5 and CSS3, 7th Edition
+   Tutorial 2
+   Case Problem 4
+   
+   Great Lakescape Lodge Style Sheet
+   Author: Guo Mingqi
+   Date:   2025.09.24
+   
+   Filename: lake_styles.css
+
+*/
+
+/* t3a: Definition of the character encoding used in the style sheet file */
+@charset "UTF-8";
+
+
+
+/* t3b: Application of a web font */
+@font-face {
+   font-family: dobkin;
+   src: url(DobkinPlain.woff);
+   src: url(DobkinPlain.ttf);
+}
+@font-face {
+   font-family: cac;
+   src: url(cac_champagne.ttf);
+   src: url(cac_champagne.woff);
+}
+#leftcol>h1 {
+   font-family: cac;
+   
+}
+#rightcol>nav>h2 {
+   font-family: cac;
+}
+
+
+body{
+   background-color:  #CCCB8A;
+}
+
+#leftcol {
+	/*t3c: setting text color using color name*/
+	color: white;
+	/*t3c: setting backgroundcolor using color name*/
+	background-color: black;
+	
+}
+
+#rightcol {
+   background-color: #582D5A;
+}
+
+footer {
+	clear: both;
+	background-color: #4D464E;
+	/*t3d: change text color by colour values*/
+	color: rgba(255, 255, 255, 0.5);
+	font-size: x-small;
+	text-align:center;
+}
+
+
+/* t3e: Selectors showing style rules applied to nested elements, child elements, and elements 
+based on the id attribute.  */
+header > nav > ul {
+	background-color:#784978;
+}
+header > nav > ul > li {
+	padding: 5px;
+}
+header > nav a {
+	color: rgba(255, 255, 255, 0.5);
+	text-decoration: none;  /* remove underline */
+}
+section#leftcol aside {
+	text-align:center;
+}
+#leftcol p{
+	padding-left: 2.5%;
+}
+section#leftcol aside:first-of-type {
+	background-color: #E3A28E;
+	
+}
+
+section#leftcol aside:last-of-type {
+	background-color: #D1BB72;
+	/*t3h: Styles that modify the padding space*/
+	padding-left: 2.5%;
+}
+
+
+section#leftcol aside:first-of-type ul{
+	/*t3f: Styles that modify the appearance of lists */
+	text-align: left;
+	/*t3f: Styles that modify the appearance of list markers */
+	list-style-type:circle;
+}
+section#leftcol aside:last-of-type h1, 
+section#leftcol aside:last-of-type h2,
+section#leftcol aside:last-of-type p{
+	text-align: left;
+} 
+
+
+/*t3g: Use of pseudo-elements and pseudo-classes as selectors. */
+section#rightcol blockquote::before{
+	content: " “ ";
+	font-weight:bold;
+}
+section#rightcol blockquote::after{
+	/* t3i: A style rule that generates content in the rendered page.  */
+	content: " ”";
+	font-weight:bold;
+}
+
+#rightcol > nav a{
+   color: rgba(255, 255, 255, 0.5);
+   text-decoration: none;
+
+}
+
+#rightcol > nav ul{
+   list-style-type: none;   
+}
+
+#rightcol > nav h2{
+   color: rgba(255, 255, 255, 0.7);
+   text-decoration: none;
+}
+
+
+#rightcol > nav h2{
+   padding:5%;
+}
+
+#rightcol > blockquote{
+   color: #C788D9;
+}
+
+
